@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "mongodb.mongodb-vscode",
+    "github.vscode-pull-request-github",
+    "ms-azuretools.vscode-docker",
+    "figma.figma-vscode-extension"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.eol": "\n",
+  "typescript.tsdk": "backend/node_modules/typescript/lib",
+  "search.exclude": { "**/node_modules": true, "**/dist": true }
+}

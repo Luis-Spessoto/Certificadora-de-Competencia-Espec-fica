@@ -1,0 +1,391 @@
+:root {
+  --ink: #14161f;
+  --bg: #f3f4f7;
+  --card: #ffffff;
+  --text: #1a1c24;
+  --muted: #6c7280;
+  --primary: #2f4bd1;
+  --primary-light: #eaefff;
+  --border: #e4e6ec;
+  --ok: #1aa06a;
+  --ok-bg: #e4f6ee;
+  --warn: #d98a1f;
+  --warn-bg: #fbf0dd;
+  --bad: #e0484f;
+  --bad-bg: #fde9ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  padding: 28px 32px;
+}
+
+.ptrack {
+  flex: 1;
+  background: var(--bg);
+  border-radius: 6px;
+  height: 9px;
+  position: relative;
+}
+
+.pfill {
+  height: 100%;
+  border-radius: 6px;
+}
+
+.ptick {
+  position: absolute;
+  top: -2px;
+  width: 2px;
+  height: 13px;
+  background: #9398ab;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.stat .lbl {
+  font-size: 10.5px;
+  color: var(--muted);
+  letter-spacing: 0.03em;
+  margin-bottom: 6px;
+}
+
+.stat .num {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.stat .note {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+}
+
+h2 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.panel h3 {
+  margin: 0 0 14px;
+  font-size: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+tr:hover td {
+  background: var(--bg);
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+}
+
+button.action {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.bar-row .name {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.bar-track {
+  flex: 1;
+  background: var(--bg);
+  border-radius: 6px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  background: var(--primary);
+}
+
+.bar-val {
+  width: 40px;
+  text-align: right;
+  color: var(--muted);
+}
+
+.alert {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  align-items: flex-start;
+}
+
+.alert .txt b {
+  display: block;
+  font-size: 13px;
+}
+
+.alert .txt span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.a-bad {
+  background: var(--bad-bg);
+}
+
+.a-warn {
+  background: var(--warn-bg);
+}
+
+/* ---------- Complementos (integração com o backend) ---------- */
+.a-info {
+  background: var(--primary-light);
+}
+
+.erro-box {
+  background: var(--bad-bg);
+  color: var(--bad);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  max-width: 520px;
+}
+
+.aviso-box {
+  background: var(--warn-bg);
+  color: var(--warn);
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  margin-bottom: 14px;
+}
+
+.caso {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.caso .linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.caso .detalhe {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.filtros {
+  display: flex;
+  gap: 8px;
+}
+
+button.action:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secundario {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.form-linha {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-top: 12px;
+}
+
+.form-linha label {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+@media print {
+  .no-print,
+  .toolbar {
+    display: none !important;
+  }
+  main {
+    padding: 0;
+  }
+}
+
+/* ---------- Cadastro, permissões e botão Sair ---------- */
+.btn-sair {
+  background: transparent;
+  color: #c7cadd;
+  border: 1px solid #3a3e4d;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-sair:hover {
+  background: #23273a;
+  color: #fff;
+}
+
+.btn-contorno {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #5a5f73;
+  border-radius: 7px;
+  padding: 9px 18px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-contorno:hover {
+  background: #23273a;
+}
+
+.btn-claro {
+  background: #e8e9ee;
+  color: var(--text);
+  border: none;
+  border-radius: 7px;
+  padding: 9px 18px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ok-box {
+  background: var(--ok-bg);
+  color: var(--ok);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+select.compacto {
+  padding: 5px 8px;
+  font-size: 12px;
+  max-width: 190px;
+}

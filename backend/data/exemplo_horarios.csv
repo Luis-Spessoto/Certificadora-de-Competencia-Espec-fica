@@ -1,0 +1,38 @@
+ano,semestre,codigo_disciplina,disciplina,turma,docentes,dia,hora_inicio,hora_fim,aulas,sala
+2026,1,AL11A,Algoritmos,T01,"Karina Lopes Teixeira",Seg,08:00,09:40,2,B204
+2026,1,AL11A,Algoritmos,T01,"Karina Lopes Teixeira",Qua,08:00,09:40,2,B204
+2026,1,ED22A,Estrutura de Dados,T01,"Karina Lopes Teixeira",Ter,10:00,11:40,2,B204
+2026,1,ED22A,Estrutura de Dados,T01,"Karina Lopes Teixeira",Qui,10:00,11:40,2,B204
+2026,1,SO33A,Sistemas Operacionais,T01,"Karina Lopes Teixeira",Sex,08:00,10:30,3,B101
+2026,1,RC44A,Redes de Computadores,T01,"Fábio Nogueira Reis",Ter,08:00,09:40,2,B102
+2026,1,RC44A,Redes de Computadores,T01,"Fábio Nogueira Reis",Qui,08:00,09:40,2,B102
+2026,1,CG66A,Computação Gráfica,T01,"Fábio Nogueira Reis",Seg,14:00,15:40,2,B103
+2026,1,CG66A,Computação Gráfica,T01,"Fábio Nogueira Reis",Qua,14:00,15:40,2,B103
+2026,1,PI55A,Projeto Integrador,T01,"Fábio Nogueira Reis;Marcelo Tavares Rocha",Sex,14:00,15:40,2,B105
+2026,1,ES77A,Engenharia de Software,T01,"Marcelo Tavares Rocha",Ter,10:00,11:40,2,B115
+2026,1,ES77A,Engenharia de Software,T01,"Marcelo Tavares Rocha",Qua,10:00,11:40,2,B115
+2026,1,ES77A,Engenharia de Software,T01,"Marcelo Tavares Rocha",Qui,14:00,15:40,2,B115
+2026,1,ES77A,Engenharia de Software,T01,"Marcelo Tavares Rocha",Sex,10:00,11:40,2,B115
+2026,1,ET88A,Ética e Legislação,T01,"Marcelo Tavares Rocha",Seg,10:00,10:50,1,B118
+2026,1,GT11A,Gestão de TI,T01,"Ana Paula Ribeiro",Qua,16:00,17:40,2,B106
+2026,1,GT11A,Gestão de TI,T01,"Ana Paula Ribeiro",Sex,16:00,17:40,2,B106
+2026,1,SI21A,Segurança da Informação,T01,"Diego Fontana Alves",Ter,14:00,15:40,2,B107
+2026,1,SI21A,Segurança da Informação,T01,"Diego Fontana Alves",Qui,14:00,15:40,2,B107
+2026,1,BD31A,Banco de Dados,T01,"João Vitor Mendes",Ter,08:00,09:40,2,B108
+2026,1,PW32A,Programação Web,T01,"João Vitor Mendes",Ter,09:00,10:40,2,B109
+2026,1,IA41A,Inteligência Artificial,T01,"Bruno Carvalho Lima;Eduarda Salles Prado",Seg,16:00,18:30,3,B112
+2026,1,IA41A,Inteligência Artificial,T01,"Bruno Carvalho Lima;Eduarda Salles Prado",Qua,16:00,18:30,3,B112
+2026,1,CP42A,Compiladores,T01,"Bruno Carvalho Lima",Ter,16:00,17:40,2,B110
+2026,1,TC43A,Teoria da Computação,T01,"Eduarda Salles Prado",Qui,16:00,17:40,2,B111
+2026,1,SD51A,Sistemas Distribuídos,T01,"Henrique Braga Souza",Seg,10:00,11:40,2,B113
+2026,1,SD51A,Sistemas Distribuídos,T01,"Henrique Braga Souza",Qua,10:00,11:40,2,B113
+2026,1,SD51A,Sistemas Distribuídos,T01,"Henrique Braga Souza",Sex,10:00,10:50,1,B113
+2026,1,CA61A,Cálculo,T01,"Carla Menezes Duarte",Seg,09:00,10:40,2,B204
+2026,1,CA61A,Cálculo,T01,"Carla Menezes Duarte",Qua,10:00,11:40,2,B204
+2026,1,AL62A,Álgebra Linear,T01,"Carla Menezes Duarte",Ter,08:00,09:40,2,B114
+2026,1,AL62A,Álgebra Linear,T01,"Carla Menezes Duarte",Qui,10:00,11:40,2,B114
+2026,1,ER71A,Engenharia de Requisitos,T01,"Patrícia Gomes Neri",Seg,16:00,17:40,2,B116
+2026,1,ER71A,Engenharia de Requisitos,T01,"Patrícia Gomes Neri",Ter,10:00,11:40,2,B116
+2026,1,ER71A,Engenharia de Requisitos,T01,"Patrícia Gomes Neri",Qua,14:00,15:40,2,B116
+2026,1,ER71A,Engenharia de Requisitos,T01,"Patrícia Gomes Neri",Qui,16:00,17:40,2,B116
+2026,1,ER71A,Engenharia de Requisitos,T01,"Patrícia Gomes Neri",Sex,10:00,11:40,2,B116

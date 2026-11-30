@@ -1,0 +1,11 @@
+# MongoDB para desenvolvimento: "docker compose up -d" na pasta backend.
+services:
+  mongo:
+    image: mongo:7
+    container_name: dacom-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-dados:/data/db
+volumes:
+  mongo-dados:

@@ -1,0 +1,51 @@
+# Integração contínua: a cada push ou Pull Request, confere tipos, roda os testes e monta o front-end.
+# O job do backend sobe um MongoDB e roda também os testes de contrato contra ele.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      mongo:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      MONGODB_URI_TESTE: mongodb://127.0.0.1:27017/dacom_teste
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - name: Conferir tipos (TypeScript)
+        run: npm run typecheck
+      - name: Testes (regras, API e repositório contra o MongoDB)
+        run: npm test
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - name: Build de produção
+        run: npm run build
